@@ -66,7 +66,7 @@ I like learning by building, experimenting with different ideas, and understandi
 
 ### ✦ Currently Exploring
 
-`Computer Vision` · `AI Agents` · `Open Source` · `LLM Systems` · `Deep Learning`
+`Computer Vision` · `AI Agents` · `Open Source` 
 
 I'm also spending time participating in ML competitions, reading other people's implementations, and trying out new ideas through small projects and experiments.
 
