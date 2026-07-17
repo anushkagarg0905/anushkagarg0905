@@ -12,7 +12,6 @@ I like learning by building, experimenting with different ideas, and understandi
 
 ### ✦ What I'm Up To
 
-* Working as an **Associate Software Engineer**, building backend automation and AWS-based workflows
 * Participating in **Kaggle competitions** and experimenting with different ML approaches
 * Currently learning more about **Computer Vision**
 * Exploring **AI agents, LLMs, and long-running AI workflows**
