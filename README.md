@@ -69,11 +69,6 @@ I like learning by building, experimenting with different ideas, and understandi
 
 I'm also spending time participating in ML competitions, reading other people's implementations, and trying out new ideas through small projects and experiments.
 
-### ✦ Let's Connect
-
-I'm always happy to connect with people working on interesting problems in AI/ML, NLP, computer vision, or open source.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)]([YOUR_LINKEDIN_URL](https://www.linkedin.com/in/anushka-garg-635638290/))
 
 ---
 
